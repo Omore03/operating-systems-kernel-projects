@@ -1,0 +1,12 @@
+* text=auto eol=lf
+
+# Binary assets
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ipynb text eol=lf
+*.pt binary
+*.pth binary
+*.ckpt binary
