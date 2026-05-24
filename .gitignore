@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Logs/runtime output
+*.log
+logs/
+outputs/tmp/
+
+# Build artifacts
+*.o
+*.a
+*.elf
+*.elf.map
+*.map
+*.bin
+*.img
+floppy.img
+disk.img
+kernel.elf
+kernel.elf.map
+bootloader.bin
+hello
+echo
+greet
+shall
+
+# Temporary helpers
+__tmp.py
+__fields.py
